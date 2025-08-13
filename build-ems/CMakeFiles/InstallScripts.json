@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/build-ems/cmake_install.cmake",
+		"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/build-ems/heifio/cmake_install.cmake",
+		"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/build-ems/tests/cmake_install.cmake",
+		"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/build-ems/libheif/cmake_install.cmake",
+		"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/build-ems/libheif/plugins/cmake_install.cmake",
+		"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/build-ems/gnome/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

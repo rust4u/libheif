@@ -1,0 +1,1 @@
+/Users/ar3d/emsdk/upstream/emscripten/em++ -D__EMSCRIPTEN_STANDALONE_WASM__=1 -L/opt/homebrew/opt/tcl-tk/lib @CMakeFiles/tai.dir/objects1.rsp -o tai.js @CMakeFiles/tai.dir/linkLibs.rsp

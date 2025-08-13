@@ -1,0 +1,1 @@
+-I"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/build-ems" -I"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/libheif" -I"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/libheif/api" -I"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/include/libheif" -I"/Users/ar3d/HEIC-apps/wasm/third_party/libheif/include"
